@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Travel Explorer — Explore the World with Us</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head><script>
+  window.addEventListener("scroll", function() {
+    const nav = document.querySelector(".nav-wrap");
+    if (window.scrollY > 20) {
+      nav.classList.add("scrolled");
+    } else {
+      nav.classList.remove("scrolled");
+    }
+  });
+</script>
+
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="logo" href="#">Travel<span>Explorer</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1 class="hero-title">Explore the World with Us</h1>
+        <p class="hero-sub">Discover amazing destinations and plan your next adventure.</p>
+        <a class="btn primary" href="#destinations">Start Exploring</a>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section id="destinations" class="section">
+      <div class="container">
+        <h2 class="section-title">Popular Destinations</h2>
+        <p class="muted">Handpicked places to spark your wanderlust.</p>
+
+        <div class="grid grid-3" id="destGrid">
+          <!-- 6 cards -->
+          <article class="card fade-up">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop&crop=entropy');"></div>
+            <div class="card-body">
+              <h3>Maldives</h3>
+              <p>Pristine beaches, crystal clear waters, and over-water bungalows.</p>
+              <a class="view-more" href="#">View More</a>
+            </div>
+          </article>
+
+          <article class="card fade-up" style="animation-delay: 60ms;">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop&crop=entropy');"></div>
+            <div class="card-body">
+              <h3>Swiss Alps</h3>
+              <p>Snowy peaks, alpine meadows and scenic train rides.</p>
+              <a class="view-more" href="#">View More</a>
+            </div>
+          </article>
+
+          <article class="card fade-up" style="animation-delay: 120ms;">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1200&auto=format&fit=crop&crop=entropy');"></div>
+            <div class="card-body">
+              <h3>Kyoto</h3>
+              <p>Ancient temples, cherry blossoms and timeless culture.</p>
+              <a class="view-more" href="#">View More</a>
+            </div>
+          </article>
+
+          <article class="card fade-up" style="animation-delay: 180ms;">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop&crop=entropy');"></div>
+            <div class="card-body">
+              <h3>New Zealand</h3>
+              <p>Epic landscapes, fjords, and adventurous trails.</p>
+              <a class="view-more" href="#">View More</a>
+            </div>
+          </article>
+
+          <article class="card fade-up" style="animation-delay: 240ms;">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop&crop=entropy');"></div>
+            <div class="card-body">
+              <h3>Paris</h3>
+              <p>Romance, art, cafés and timeless city walks.</p>
+              <a class="view-more" href="#">View More</a>
+            </div>
+          </article>
+
+          <article class="card fade-up" style="animation-delay: 700ms;">
+  <div class="card-media"
+       style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop');">
+  </div>
+  <div class="card-body">
+    <h3>Bali Temple</h3>
+    <p>Peaceful Balinese temple surrounded by water and nature.</p>
+    <a class="view-more" href="#">View More</a>
+  </div>
+</article>
+
+
+
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="section bg-soft">
+      <div class="container">
+        <h2 class="section-title">Travel Categories</h2>
+        <div class="categories-row">
+          <div class="cat-card fade-up"><div class="cat-ico">✈️</div><div class="cat-label">Flights</div></div>
+          <div class="cat-card fade-up" style="animation-delay:60ms"><div class="cat-ico">🏨</div><div class="cat-label">Hotels</div></div>
+          <div class="cat-card fade-up" style="animation-delay:120ms"><div class="cat-ico">🍴</div><div class="cat-label">Food</div></div>
+          <div class="cat-card fade-up" style="animation-delay:180ms"><div class="cat-ico">🚗</div><div class="cat-label">Road Trips</div></div>
+          <div class="cat-card fade-up" style="animation-delay:240ms"><div class="cat-ico">🏝️</div><div class="cat-label">Beaches</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <h2 class="section-title">What Travelers Say</h2>
+        <div class="grid grid-3">
+          <div class="review-card fade-up">
+            <div class="avatar" style="background-image:url('https://randomuser.me/api/portraits/women/68.jpg')"></div>
+            <h4>Priya Sharma</h4>
+            <p class="muted">"Beautifully organized picks and the images convinced me to book a trip! Loved the design."</p>
+          </div>
+          <div class="review-card fade-up" style="animation-delay:80ms">
+            <div class="avatar" style="background-image:url('https://randomuser.me/api/portraits/men/45.jpg')"></div>
+            <h4>Rahul Verma</h4>
+            <p class="muted">"Great ideas for road trips — the sample itineraries were inspiring."</p>
+          </div>
+          <div class="review-card fade-up" style="animation-delay:160ms">
+            <div class="avatar" style="background-image:url('https://randomuser.me/api/portraits/women/22.jpg')"></div>
+            <h4>Ananya Kapoor</h4>
+            <p class="muted">"Simple layout and clear images — made choosing a destination easy."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section bg-soft">
+      <div class="container contact-grid">
+        <div class="contact-info fade-up">
+          <h2>CONTACT US</h2>
+          <p class="muted">Have questions or want travel tips? Send us a message.</p>
+          <ul class="contact-list muted">
+            <li>✉️ hello@travelexplorer.example</li>
+            <li>📍 Somewhere on Earth</li>
+          </ul>
+        </div>
+
+        <form class="contact-form fade-up" style="animation-delay:80ms" onsubmit="handleContact(event)">
+          <label><input type="text" id="name" placeholder="Your name" required></label>
+          <label><input type="email" id="email" placeholder="Email address" required></label>
+          <label><textarea id="message" placeholder="Message" rows="5" required></textarea></label>
+          <button class="btn primary" type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>TravelExplorer</strong>
+        <p class="muted">Inspiring journeys, one page at a time.</p>
+      </div>
+      <div class="footer-links muted">
+        <a href="#">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div class="social muted">Follow us: <span>🌐 ✨</span></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
